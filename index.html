@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Home | Visit Pabna</title>
+<link href="css/style.css" rel="stylesheet" type="text/css"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/></head>
+<body>
+<div id="background">
+<div id="page">
+<div id="header">
+<div id="logo">
+<a href="index.html"><img alt="Visit Pabna logo" height="112" src="images/visit-pabna-logo.png" width="118"/></a>
+</div>
+<div id="navigation">
+<ul><li class="selected"><a href="index.html">Home</a></li><li><a href="about.html">About Pabna</a></li><li><a href="attractions.html">Tourist Attractions</a></li><li><a href="nature.html">Nature and Heritage</a></li><li><a href="food.html">Local Food</a></li><li><a href="travel.html">Travel Guide</a></li><li><a href="creator.html">About Me</a></li></ul>
+</div>
+</div>
+<div id="contents"><div class="template-link"><a href="https://freewebsitetemplates.com/preview/beachresort/index.html" rel="noopener noreferrer" target="_blank">View Original Website Template</a></div>
+<h2 aria-live="polite" id="welcomeMessage"></h2>
+<div id="adbox"><img alt="Boats on a river at sunset" src="images/pabna-banner.jpg"/><h1>Discover the Beauty of Pabna!</h1>
+<p>Welcome to Pabna, a district of Bangladesh known for its history, rivers, green countryside, and cultural heritage. Explore some of the places and traditions that make it worth discovering.</p></div>
+<div id="tripPlanner"><h2>Plan Your Pabna Trip</h2><p>Choose a place to learn a little about it.</p><label for="destination">Select a destination:</label>
+<select id="destination"><option value="bridge">Hardinge Bridge</option><option value="temple">Jor Bangla Temple</option><option value="river">River Scenery</option></select>
+<button onclick="explorePabna()" type="button">Explore Destination</button><p aria-live="polite" id="tripResult"></p></div>
+<div id="main"><div class="box"><div><div><h3>Popular Places in Pabna</h3><ul>
+<li><h4><a href="attractions.html">Hardinge Bridge</a></h4><span>Paksey, Pabna</span><p>Hardinge Bridge is a historic railway bridge across the Padma River near Paksey.</p></li>
+<li><h4><a href="attractions.html">Jor Bangla Temple</a></h4><span>Pabna</span><p>This historic temple is an example of the region's architectural heritage.</p></li>
+</ul></div></div></div>
+<div class="box" id="testimonials"><div><div><h3>Why Visit Pabna?</h3><p>Discover historic landmarks, river landscapes, village scenery, and the everyday traditions of Bangladesh.</p></div></div></div></div>
+<div id="sidebar"><div class="section"><a href="attractions.html"><img alt="Explore tourist attractions" src="images/attractions.jpg"/></a></div>
+<div class="section"><a href="nature.html"><img alt="Explore rivers and nature" src="images/nature.jpg"/></a></div>
+<div class="section"><a href="food.html"><img alt="Explore traditional local sweets" src="images/local-food.jpg"/></a></div></div></div>
+</div>
+<div id="footer">
+<div>
+<ul class="navigation"><li class="active"><a href="index.html">Home</a></li><li><a href="about.html">About Pabna</a></li><li><a href="attractions.html">Tourist Attractions</a></li><li><a href="nature.html">Nature and Heritage</a></li><li><a href="food.html">Local Food</a></li><li><a href="travel.html">Travel Guide</a></li><li><a href="creator.html">About Me</a></li></ul>
+
+</div>
+<p>Student ID: 26224577 | Name: S M Yealid</p>
+</div>
+</div>
+<script>
+document.getElementById("welcomeMessage").textContent = "Welcome to Visit Pabna";
+function explorePabna() {
+    var place = document.getElementById("destination").value;
+    var message = "";
+    if (place === "bridge") {
+        message = "Hardinge Bridge is a historic railway bridge over the Padma River near Paksey.";
+    } else if (place === "temple") {
+        message = "Jor Bangla Temple is a historic landmark showing the architectural heritage of Pabna.";
+    } else if (place === "river") {
+        message = "The river scenery of Pabna includes open water, boats, and peaceful views.";
+    }
+    document.getElementById("tripResult").textContent = message;
+}
+</script></body>
+</html>
